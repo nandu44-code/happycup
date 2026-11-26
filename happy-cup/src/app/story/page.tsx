@@ -46,36 +46,35 @@ export default function StoryPage() {
             </Link>
           </div>
         </section>
-          </Reveal>
-          <Reveal>
-              
-      <section className="values-row">
-        <div>
-          <span className="eyebrow">01 / THOUGHTFUL</span>
-          <h3>Made with care.</h3>
-          <p>
-            Little details matter. From the first pour to the final plate, we
-            put thought into what we serve.
-          </p>
-        </div>
-        <div>
-          <span className="eyebrow">02 / WELCOMING</span>
-          <h3>Room for everyone.</h3>
-          <p>
-            Catch up, slow down, take a moment. There's always a place for you
-            here.
-          </p>
-        </div>
-        <div>
-          <span className="eyebrow">03 / JOYFUL</span>
-          <h3>Everyday, elevated.</h3>
-          <p>
-            We find happiness in the everyday and love sharing it, one cup at a
-            time.
-          </p>
-        </div>
-      </section>
-    </Reveal>
+      </Reveal>
+      <Reveal>
+        <section className="values-row">
+          <div>
+            <span className="eyebrow">01 / THOUGHTFUL</span>
+            <h3>Made with care.</h3>
+            <p>
+              Little details matter. From the first pour to the final plate, we
+              put thought into what we serve.
+            </p>
+          </div>
+          <div>
+            <span className="eyebrow">02 / WELCOMING</span>
+            <h3>Room for everyone.</h3>
+            <p>
+              Catch up, slow down, take a moment. There&apos;s always a place for
+              you here.
+            </p>
+          </div>
+          <div>
+            <span className="eyebrow">03 / JOYFUL</span>
+            <h3>Everyday, elevated.</h3>
+            <p>
+              We find happiness in the everyday and love sharing it, one cup at
+              a time.
+            </p>
+          </div>
+        </section>
+      </Reveal>
     </div>
   );
 }

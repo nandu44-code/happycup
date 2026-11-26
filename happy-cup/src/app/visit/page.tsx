@@ -4,15 +4,14 @@ import Reveal from "@/components/animations/Reveal";
 
 export default function VisitPage() {
   return (
-      <div className="inner-page">
-          <Reveal>
-              
-      <PageIntro
-        kicker="WE'LL PUT THE KETTLE ON"
-        title="Come on in."
-        text="Whether it's your first visit or your usual stop, there's a happy cup waiting for you."
+    <div className="inner-page">
+      <Reveal>
+        <PageIntro
+          kicker="WE'LL PUT THE KETTLE ON"
+          title="Come on in."
+          text="Whether it's your first visit or your usual stop, there's a happy cup waiting for you."
         />
-        </Reveal>
+      </Reveal>
       <section className="visit-layout">
         <div className="visit-details">
           <div className="detail-block">
@@ -42,7 +41,7 @@ export default function VisitPage() {
               <Clock3 />
             </span>
             <div>
-              <span className="eyebrow">WHEN WE'RE HERE</span>
+              <span className="eyebrow">WHEN WE&apos;RE HERE</span>
               <h2>Take your time.</h2>
               <p>
                 Monday – Sunday
@@ -58,7 +57,7 @@ export default function VisitPage() {
             </span>
             <div>
               <span className="eyebrow">SAY HELLO</span>
-              <h2>Let's talk.</h2>
+              <h2>Let&apos;s talk.</h2>
               <p>[Add phone number]</p>
               <a
                 className="under-link"

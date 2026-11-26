@@ -54,10 +54,10 @@ export default function MenuPage() {
             ))}
           </div>
         </Reveal>
-          <p className="text-xl">
-            Our menu changes with the seasons. Please ask our team about today's
-            specials and dietary information.
-          </p>
+        <p className="text-xl">
+          Our menu changes with the seasons. Please ask our team about
+          today&apos;s specials and dietary information.
+        </p>
       </section>
     </div>
   );
