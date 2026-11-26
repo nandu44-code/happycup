@@ -1,7 +1,6 @@
 "use client";
 import { useState } from "react";
 import Image from "next/image";
-import { ArrowUpRight } from "lucide-react";
 import PageIntro from "@/components/PageIntro";
 import { categories, menu } from "@/data/menu";
 import Reveal from "@/components/animations/Reveal";

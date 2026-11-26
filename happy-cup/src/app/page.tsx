@@ -1,7 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import Reveal from "@/components/animations/Reveal";
-import { ArrowDown, ArrowUpRight, Instagram } from "lucide-react";
+import { ArrowDown, ArrowUpRight } from "lucide-react";
 const photos = [
   {
     src: "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1200&q=90",
@@ -187,7 +187,7 @@ export default function Home() {
           </Link>
         </div>
         <div className="teaser-photos">
-          {photos.map((photo, i) => (
+          {photos.map((photo) => (
             <div className={`teaser-photo ${photo.className}`} key={photo.src}>
               <Image
                 src={photo.src}
